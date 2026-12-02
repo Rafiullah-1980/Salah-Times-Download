@@ -4,7 +4,7 @@
   <p><strong>Accurate daily Salah start & Jamaat times, reliable background alarms, and home screen widgets in 7 languages.</strong></p>
 </div>
 
-### 📲 [Download Android APK (v1.0.0 – 4.99 MB)](https://github.com)
+### 📲 [Download Android APK (v1.0.0 – 4.99 MB)](../../releases/latest)
 
 ---
 
