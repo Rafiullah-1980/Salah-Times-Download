@@ -3,7 +3,8 @@
   <h1>Salah Times – Prayer & Jamaat Alarms</h1>
   <p><strong>Accurate daily Salah start & Jamaat times, reliable background alarms, and home screen widgets in 7 languages.</strong></p>
 
-  <h3>📲 <a href="https://github.com">Download Android APK (v1.0.0 – 4.99 MB)</a></h3>
+    <h3>📲 <a href="https://github.com">Download Android APK (v1.0.0 – 4.99 MB)</a></h3>
+
 </div>
 
 ---
